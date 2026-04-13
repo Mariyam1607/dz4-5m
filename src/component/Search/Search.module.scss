@@ -1,0 +1,22 @@
+.searchBox {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.input {
+    padding: 10px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid #0009e8;
+}
+.button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #4f46e5;
+    color: white;
+    border: 1px solid #0009e8;
+  &:hover {
+    background: #4338ca;
+  }
+}
